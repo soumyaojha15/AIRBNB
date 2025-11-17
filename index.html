@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  mongodb+srv://root:root@completecoading.qtxlchh.mongodb.net/?retryWrites=true&w=majority&appName=CompleteCoading
+  <!-- <%- include('../partials/head') %>
+  </head>
+  <body class="bg-gray-100">
+    <%- include('../partials/navbar') %>
+
+    <header>
+      <h1 class="bg-red-400 m-[30px] p-5 font-bold text-3xl text-center">
+        Register Your Home Here
+      </h1>
+    </header>
+
+    <main class="container mx-auto mt-8 p-8 rounded-lg shadow-md">
+      <h1 class="text-3xl font-bold mb-6 text-center text-gray-800">
+       <%= editing ? "Edit" : "Register" %>  Your Home On Airbnb
+      </h1>
+
+     <div class="w-[60%] mx-auto my-10 p-6 bg-white rounded-lg shadow-md">
+
+       <form action="/host/<%= editing ? "edit-home" : "add-home" %>" method="POST" class="mx-auto">
+
+        <input type="hidden" name="id" value="<%= editing ?  home._id  : ''%>">
+        <div class="w-full">
+          <input
+            type="text"
+            name="houseName"
+            value="<%= editing ?  home.houseName  : ''%>"
+            placeholder="Enter Your House Name"
+            class="border rounded-md w-full m-5 p-5"
+          />
+        </div>
+
+        <div>
+          <input
+            type="text"
+            name="price"
+            value="<%= editing ?  home.price  : ''%>"
+            placeholder="Enter Housre Price"
+            class="w-full m-5 p-5 border rounded-md"
+          />
+        </div>
+
+        <div>
+          <input
+            type="text"
+            name="location"
+            value="<%= editing ?  home.location  : ''%>"
+            placeholder="Enter Your House Location"
+            class="w-full m-5 p-5 border rounded-md"
+          />
+        </div>
+
+        <div>
+          <input
+            type="text"
+            name="rating"
+            value="<%= editing ?  home.rating : ''%>"
+            placeholder="Enter Your House Rating"
+            class="w-full m-5 p-5 border rounded-md"
+          />
+        </div>
+
+        <div>
+          <input
+            type="text"
+            name="photo"
+            value="<%= editing ?  home.photo  : ''%>"
+            placeholder="Enter Your photo"
+            class="w-full m-5 p-5 border rounded-md"
+          />
+        </div>
+
+
+        <div>
+          <textarea 
+            name="description"
+            placeholder="Describe Your Home"
+            class="w-full m-5 p-5 border rounded-md" ><%= editing ?  home.description : ''%>
+          </textarea>
+        </div>
+
+
+
+        <div>
+          <input type="submit" value="<%= editing ? "Update Home" : "Add Home"%>" />
+        </div>
+      </form>
+     </div>
+    </main>
+  </body>
+</html> -->
+
+<!-- 
+    <header class="py-8 bg-red-400 text-white text-center">
+      <h1 class="text-4xl font-bold">Register Your Home Here</h1>
+    </header> -->
+
+
+<!-- 
+    <%- include('../partials/head') %>
+  </head>
+  <body>
+      <%- include('../partials/navbar') %>
+      <main class="container mx-auto bg-white shadow-lg rounded-lg p-8 mt-10 max-w-6xl">
+          <h2 class="text-3xl text-red-500 font-bold text-center mb-6">
+              Details of <%= home.houseName %>
+          </h2>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="rounded-lg overflow-hidden">
+                  <img src="<%= home.photo %>" alt="<%= home.name %>" class="w-full h-96 object-cover">
+              </div>
+              
+              <div class="space-y-6">
+                  <div class="border-b pb-4">
+                      <h3 class="text-2xl font-semibold mb-2">Description</h3>
+                      <p class="text-gray-600"><%= home.description %></p>
+                  </div>
+
+                  <div class="border-b pb-4">
+                      <h3 class="text-2xl font-semibold mb-2">Location</h3>
+                      <p class="text-gray-600"><%= home.location %></p>
+                  </div>
+                  
+                  <div class="border-b pb-4">
+                      <h3 class="text-2xl font-semibold mb-2">Price</h3>
+                      <p class="text-green-600 text-xl font-bold">$<%= home.price %> / night</p>
+                  </div>
+                  
+                  <div class="border-b pb-4">
+                      <h3 class="text-2xl font-semibold mb-2">Rating</h3>
+                      <div class="flex items-center">
+                          <span class="text-yellow-400 text-xl">★</span>
+                          <span class="ml-2 text-lg"><%= home.rating %> / 5</span>
+                      </div>
+                  </div>
+                  <div class="mt-3">
+                    <%- include('../partials/favourite') %>
+                  </div>
+              </div>
+          </div>
+      </main>
+  </body>
+</html> -->
+    
+</body>
+</html>

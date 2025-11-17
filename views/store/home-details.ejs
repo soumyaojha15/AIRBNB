@@ -1,0 +1,73 @@
+<%- include('../partials/head') %>
+</head>
+<body class="bg-white">
+    <%- include('../partials/navbar') %>
+
+    <main class="container mx-auto px-4 py-12 max-w-6xl">
+        <div class="bg-gray-100 shadow-2xl rounded-lg overflow-hidden">
+
+            <h2 class="text-3xl font-bold p-6 text-center text-red-500">Here is Your Home Details</h2>
+
+            <!-- Image Wrapper with Padding -->
+            <div class="p-6">
+                <div class="relative rounded-lg overflow-hidden shadow-lg">
+                    <img src="<%= home.photo %>" alt="<%= home.name %>" class="w-full h-[500px] object-cover rounded-lg hover:scale-105 transition-transform duration-300">
+
+                    <!-- House Name Overlay -->
+                    <div class="absolute bottom-4 left-4 text-white px-6 py-3 rounded-lg  ">
+                        <h2 class="text-4xl font-bold tracking-wide"><%= home.houseName %></h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Details Section -->
+            <div class="px-8 pb-8 space-y-8">
+
+                <!-- Top Info: Location, Price, Rating -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+                    <div class="bg-red-100 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <i class="fas fa-map-marker-alt text-2xl text-blue-500 mb-3"></i>
+                        <h3 class="text-sm text-gray-500 uppercase tracking-wide mb-2">Location</h3>
+                        <p class="text-lg font-medium text-gray-800"><%= home.location %></p>
+                    </div>
+                    <div class="bg-red-100 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <i class="fas fa-tags text-2xl text-green-500 mb-3"></i>
+                        <h3 class="text-sm text-gray-500 uppercase tracking-wide mb-2">Price / Night</h3>
+                        <p class="text-xl font-bold text-green-600">Rs-<%= home.price %></p>
+                    </div>
+                    <div class="bg-red-100 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <i class="fas fa-star text-2xl text-yellow-400 mb-3"></i>
+                        <h3 class="text-sm text-gray-500 uppercase tracking-wide mb-2">Rating </h3>
+                        <div class="flex justify-center items-center">
+                            <span class="ml-2 text-lg font-medium"><%= home.rating %></span>
+                        </div>
+                    </div>
+                </div>
+<!-- Description -->
+<div class="border-t border-gray-200 pt-8">
+    <!-- Header (Icon + Title) -->
+    <div class="flex items-center mb-6">
+        <i class="fas fa-home text-3xl text-indigo-500 mr-4"></i>
+        <h3 class="text-3xl font-bold text-gray-800">About this place</h3>
+    </div>
+
+    <!-- Make sure this is outside the flex so it's aligned to the left of the title -->
+    <p class="text-gray-700 text-lg leading-relaxed tracking-wide ml-[3.25rem]">
+        <%= home.description %>
+    </p>
+</div>
+
+
+                <!-- Add to Favourites -->
+                <div class="pt-6 border-t">
+                    <%- include('../partials/favourite') %>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Add Font Awesome in the head section -->
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
+</body>
+</html>

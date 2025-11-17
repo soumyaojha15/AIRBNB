@@ -1,0 +1,19 @@
+
+//EXTERNAL MODULE 
+const express = require('express');
+const hostRouter = express.Router();
+
+
+//LOCAL MODULE
+const hostController = require("../controller/hostcontroller");
+
+
+hostRouter.get("/add-home", hostController.getAddHome);
+hostRouter.post("/add-home", hostController.postAddHome);
+hostRouter.get("/host-homelist", hostController.getHostHomes);
+hostRouter.get("/edit-home/:homeId", hostController.getEditHome);
+hostRouter.post("/edit-home", hostController.postEditHome);
+hostRouter.post("/delete-home/:homeId", hostController.postDeleteHome);
+
+module.exports = hostRouter;
+
